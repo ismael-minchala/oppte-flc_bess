@@ -1,0 +1,20 @@
+# MATLAB auto-save files
+*.asv
+*.m~
+
+# Simulink autosave and cache
+slprj/
+.SimulinkCache/
+*.slxc
+*.slxp
+
+# Code generation
+codegen/
+
+# macOS metadata
+.DS_Store
+
+# MATLAB data files with potentially large simulation outputs
+# (raw .mat outputs are not tracked; only calibration .mat files are included)
+# Uncomment the line below if you do NOT want to track any .mat files:
+# *.mat
